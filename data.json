@@ -1,0 +1,494 @@
+{
+ "updatedAt": "2026-12-10T11:48:24+09:00",
+ "totalSkills": 38,
+ "xp": 3800,
+ "level": 9,
+ "title": "英傑右腕",
+ "xpIntoLevel": 200,
+ "xpForNext": 900,
+ "skillsToNext": 7,
+ "today": "2026-12-10",
+ "todaySkills": [
+  {
+   "id": "ffmpeg-pro",
+   "title": "ffmpeg-pro",
+   "desc": "Master FFmpeg for video/audio conversion, compression, trimming, subtitles, streaming, and batch processing.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "short-form-video",
+   "title": "Short-Form Video Pipeline (TikTok / Reels / Shorts)",
+   "desc": "Short-form video production spec (TikTok/Reels/Shorts): safe zones per platform, upload specs, duration strate",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "social-media-manager",
+   "title": "social-media-manager",
+   "desc": "Plan, create, and manage social media presence — content calendars, platform strategy, engagement, and perform",
+   "category": "運用",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "subtitle-pro",
+   "title": "subtitle-pro",
+   "desc": "Create accurate subtitles and captions with timing, formatting standards, SRT/VTT workflows, and QC.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "thumbnail-maker",
+   "title": "thumbnail-maker",
+   "desc": "Design high-CTR video thumbnails with composition, text, emotion, and platform-specific optimization.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "video-color-grading",
+   "title": "Color Grading for Video Production",
+   "desc": "Color grading craft for video: profiles, LUT workflow, FFmpeg filter reference (eq, curves, lut3d), skin-tone ",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "video-marketer",
+   "title": "video-marketer",
+   "desc": "Do video marketing — YouTube strategy, short-form video, video ads, and repurposing video into pipeline.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "video-subtitle-sync",
+   "title": "Subtitle Sync Skill",
+   "desc": "Subtitle timing strategy for video: SRT/VTT formats, cue-length rules for vertical short-form, readability.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "video-typography",
+   "title": "Typography for Video Production",
+   "desc": "Typography for video: title/body/subtitle sizing, reading speed, safe areas, contrast, font discipline.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "weekly-ops-report",
+   "title": "Weekly Ops Report",
+   "desc": "Turn raw operational data into a weekly management report that answers exactly three questions - what changed,",
+   "category": "運用",
+   "date": "2026-12-10",
+   "learned": false
+  }
+ ],
+ "achievements": [
+  {
+   "id": "first",
+   "name": "はじめの一歩",
+   "desc": "スキルを1個取得",
+   "unlocked": true,
+   "date": "2026-11-03"
+  },
+  {
+   "id": "ten",
+   "name": "二桁の実力",
+   "desc": "スキル10個到達",
+   "unlocked": true,
+   "date": ""
+  },
+  {
+   "id": "twenty",
+   "name": "スキルコレクター",
+   "desc": "スキル20個到達",
+   "unlocked": true,
+   "date": ""
+  },
+  {
+   "id": "thirty",
+   "name": "スキルマスター",
+   "desc": "スキル30個到達",
+   "unlocked": true,
+   "date": ""
+  },
+  {
+   "id": "forty",
+   "name": "伝説への挑戦",
+   "desc": "スキル40個到達",
+   "unlocked": false,
+   "date": ""
+  },
+  {
+   "id": "video5",
+   "name": "動画職人",
+   "desc": "動画系スキル5種",
+   "unlocked": true,
+   "date": ""
+  },
+  {
+   "id": "manga5",
+   "name": "漫画の相棒",
+   "desc": "漫画系スキル5種",
+   "unlocked": true,
+   "date": ""
+  },
+  {
+   "id": "store3",
+   "name": "店舗番長",
+   "desc": "店舗系スキル3種",
+   "unlocked": true,
+   "date": ""
+  },
+  {
+   "id": "day5",
+   "name": "大量習得",
+   "desc": "1日に5個以上取得",
+   "unlocked": true,
+   "date": "2026-12-05"
+  },
+  {
+   "id": "day10",
+   "name": "怒涛の習得",
+   "desc": "1日に10個取得",
+   "unlocked": true,
+   "date": "2026-12-10"
+  },
+  {
+   "id": "week",
+   "name": "学習週間",
+   "desc": "7日間で3日以上スキル取得",
+   "unlocked": true,
+   "date": ""
+  },
+  {
+   "id": "allcat",
+   "name": "マルチな右腕",
+   "desc": "全カテゴリにスキルあり",
+   "unlocked": true,
+   "date": ""
+  }
+ ],
+ "achUnlocked": 11,
+ "achTotal": 12,
+ "byCategory": {
+  "運用": 5,
+  "汎用": 7,
+  "漫画": 6,
+  "動画": 15,
+  "店舗": 5
+ },
+ "skills": [
+  {
+   "id": "weekly-ops-report",
+   "title": "Weekly Ops Report",
+   "desc": "Turn raw operational data into a weekly management report that answers exactly three questions - what changed,",
+   "category": "運用",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "video-typography",
+   "title": "Typography for Video Production",
+   "desc": "Typography for video: title/body/subtitle sizing, reading speed, safe areas, contrast, font discipline.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "video-subtitle-sync",
+   "title": "Subtitle Sync Skill",
+   "desc": "Subtitle timing strategy for video: SRT/VTT formats, cue-length rules for vertical short-form, readability.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "video-marketer",
+   "title": "video-marketer",
+   "desc": "Do video marketing — YouTube strategy, short-form video, video ads, and repurposing video into pipeline.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "video-color-grading",
+   "title": "Color Grading for Video Production",
+   "desc": "Color grading craft for video: profiles, LUT workflow, FFmpeg filter reference (eq, curves, lut3d), skin-tone ",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "thumbnail-maker",
+   "title": "thumbnail-maker",
+   "desc": "Design high-CTR video thumbnails with composition, text, emotion, and platform-specific optimization.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "subtitle-pro",
+   "title": "subtitle-pro",
+   "desc": "Create accurate subtitles and captions with timing, formatting standards, SRT/VTT workflows, and QC.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "social-media-manager",
+   "title": "social-media-manager",
+   "desc": "Plan, create, and manage social media presence — content calendars, platform strategy, engagement, and perform",
+   "category": "運用",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "short-form-video",
+   "title": "Short-Form Video Pipeline (TikTok / Reels / Shorts)",
+   "desc": "Short-form video production spec (TikTok/Reels/Shorts): safe zones per platform, upload specs, duration strate",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "ffmpeg-pro",
+   "title": "ffmpeg-pro",
+   "desc": "Master FFmpeg for video/audio conversion, compression, trimming, subtitles, streaming, and batch processing.",
+   "category": "動画",
+   "date": "2026-12-10",
+   "learned": false
+  },
+  {
+   "id": "verify_before_done",
+   "title": "Verify Before Done（完了と言う前の検証）",
+   "desc": "完了と言う前の検証。「やった」「直った」「反映された」と報告する前に、相手が見える場所（店頭・公開投稿・公開URL）で対象そのものを開いて証拠を取り直す原則を、全作業共通で固定する。店舗変更・投稿・データ同期・アプリ公開",
+   "category": "汎用",
+   "date": "2026-12-08",
+   "learned": false
+  },
+  {
+   "id": "store_seo_audit",
+   "title": "Store SEO Audit（検索に出ない理由の診断）",
+   "desc": "店舗サイトやブログが検索結果に出てこない理由の診断（SEO監査）。原因を「技術」「構造」「中身」の3層に分けて点検し、直す順番まで決める。WanWan Selectや今後作るブログの検索流入を点検するときに使う。手法は公",
+   "category": "店舗",
+   "date": "2026-12-08",
+   "learned": false
+  },
+  {
+   "id": "store_cro_diagnosis",
+   "title": "Store CRO Diagnosis（ページ転換率の診断と改善）",
+   "desc": "ページ転換率（CRO）の診断と改善。アクセスはあるのに買われない・カートに入らないページについて、数字の切り分けと仮説の順序で離脱原因を特定し、直す価値の高い順に改善案を出す。WanWan Selectなど店舗ページの売",
+   "category": "店舗",
+   "date": "2026-12-08",
+   "learned": false
+  },
+  {
+   "id": "sales_copywriting",
+   "title": "Sales Copywriting（売るための文章の型）",
+   "desc": "売るための文章（コピーライティング）の型。商品ページ・特集ページ・広告文・SNS投稿文を、前提シート→見出し→本文の順で一定の型で書く。WanWan Selectの商品説明や特集、広告文を作るときに使う。手法は公開情報か",
+   "category": "店舗",
+   "date": "2026-12-08",
+   "learned": false
+  },
+  {
+   "id": "distinctive_frontend_design",
+   "title": "Distinctive Frontend Design（AIっぽくない画面設計の判断）",
+   "desc": "AIっぽくない画面設計の判断。自作アプリやページが「どこかで見た無難なテンプレ」に寄るのを防ぎ、方向性を先に決めて色・文字・余白を統一する。新しいアプリ・ダッシュボード・特集ページの作成や、既存画面の見た目変更（店舗のホ",
+   "category": "汎用",
+   "date": "2026-12-08",
+   "learned": false
+  },
+  {
+   "id": "reference_first_production",
+   "title": "Reference First Production",
+   "desc": "Extract and measure a user supplied reference, such as a video, a shop collection or a candidate list, before ",
+   "category": "漫画",
+   "date": "2026-12-07",
+   "learned": true
+  },
+  {
+   "id": "muse-video",
+   "title": "Muse Video — AI 视频前期策划引擎",
+   "desc": "When the user asks to 策划/构思/设计/写脚本/画分镜 for a video project — e.g. '帮我策划一个广告创意' '这个产品演示视频怎么拍' '帮我写科幻短片的分镜脚本' '给",
+   "category": "動画",
+   "date": "2026-12-07",
+   "learned": false
+  },
+  {
+   "id": "ig_manga_auto_posting",
+   "title": "Instagram Manga Auto-Posting System",
+   "desc": "",
+   "category": "漫画",
+   "date": "2026-12-07",
+   "learned": false
+  },
+  {
+   "id": "advertising_campaigns_live_check",
+   "title": "Advertising Campaign Live Check",
+   "desc": "Check whether an existing ad campaign is still live, confirm a manual fix was saved, and choose the optimisati",
+   "category": "店舗",
+   "date": "2026-12-06",
+   "learned": false
+  },
+  {
+   "id": "social_account_scope_check",
+   "title": "Social Account Scope Check",
+   "desc": "Confirm whether a new social presence means a separate login account or a sub entity under an existing login b",
+   "category": "運用",
+   "date": "2026-12-05",
+   "learned": false
+  },
+  {
+   "id": "motion-design",
+   "title": "Motion Design Skill",
+   "desc": ">",
+   "category": "動画",
+   "date": "2026-12-05",
+   "learned": false
+  },
+  {
+   "id": "hairline-create",
+   "title": "Hairline: create a figure",
+   "desc": "Use when someone asks for a new Hairline figure, or runs /hairline-create with an idea. Draws one isometric li",
+   "category": "汎用",
+   "date": "2026-12-05",
+   "learned": false
+  },
+  {
+   "id": "hairline-adopt",
+   "title": "Hairline: adopt a drawing",
+   "desc": "Use when someone has an SVG (an icon, a logo, an illustration) and wants it as a Hairline figure, or runs /hai",
+   "category": "汎用",
+   "date": "2026-12-05",
+   "learned": false
+  },
+  {
+   "id": "anatomy-reveal",
+   "title": "Anatomy Reveal",
+   "desc": "Build any physical object (a product, a tool, furniture, an instrument, a shoe, a vehicle, a piece of jeweller",
+   "category": "動画",
+   "date": "2026-12-05",
+   "learned": false
+  },
+  {
+   "id": "anatomy",
+   "title": "Anatomy",
+   "desc": "Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real phys",
+   "category": "動画",
+   "date": "2026-12-05",
+   "learned": false
+  },
+  {
+   "id": "vertical_short_text_overlay_check",
+   "title": "Vertical Short Text Overlay Check",
+   "desc": "Verify headline and caption overlays in a vertical short by measuring rendered frames against the format safe ",
+   "category": "動画",
+   "date": "2026-12-04",
+   "learned": true
+  },
+  {
+   "id": "multi_angle_research",
+   "title": "Multi-Angle Research（多視点リサーチ）",
+   "desc": "Research a business/operations question from multiple perspectives in parallel and return a prioritized, sourc",
+   "category": "汎用",
+   "date": "2026-12-03",
+   "learned": false
+  },
+  {
+   "id": "find-skills",
+   "title": "Find Skills (Muse-adapted)",
+   "desc": "Discover and install agent skills from the open agent skills ecosystem (skills.sh / `npx skills`) when the use",
+   "category": "汎用",
+   "date": "2026-12-03",
+   "learned": false
+  },
+  {
+   "id": "youtube_upload_blocker_preflight",
+   "title": "YouTube Upload Blocker Preflight",
+   "desc": "Preflight a YouTube batch upload for channel identity, login verification, daily upload limits and phone verif",
+   "category": "動画",
+   "date": "2026-12-01",
+   "learned": true
+  },
+  {
+   "id": "manga_production_pipeline",
+   "title": "Manga Production Pipeline",
+   "desc": "Run manga work end to end from batch queue and screening through identification, remake or image short build, ",
+   "category": "漫画",
+   "date": "2026-12-01",
+   "learned": true
+  },
+  {
+   "id": "store_operations_shopify_checks",
+   "title": "Shopify Storefront Checks",
+   "desc": "Verify Shopify price, buyability, delivery and product image changes at the live storefront when connector amo",
+   "category": "店舗",
+   "date": "2026-11-27",
+   "learned": true
+  },
+  {
+   "id": "ai_video_toolchain",
+   "title": "AI Video Toolchain",
+   "desc": "Choose and operate the 14 learned video tools (Remotion Skills, Remotion, HyperFrames, GSAP, Three.js, Blender",
+   "category": "動画",
+   "date": "2026-11-27",
+   "learned": true
+  },
+  {
+   "id": "manga_youtube_batch_pipeline",
+   "title": "Manga YouTube Batch Pipeline",
+   "desc": "Run a batch of YouTube manga promo URLs end to end, from download and work identification through screening, r",
+   "category": "漫画",
+   "date": "2026-11-21",
+   "learned": false
+  },
+  {
+   "id": "manga_video_remake",
+   "title": "Manga Video Remake",
+   "desc": "Remake supplied manga promo videos and image sequences to an approved house style or to the narrowed scope the",
+   "category": "漫画",
+   "date": "2026-11-21",
+   "learned": false
+  },
+  {
+   "id": "manga_image_short_production",
+   "title": "Manga Image Short Production",
+   "desc": "Build a short vertical video from supplied manga pages with continuous fast narration, verified stable images ",
+   "category": "漫画",
+   "date": "2026-11-21",
+   "learned": false
+  },
+  {
+   "id": "app_creation_hosted_checks",
+   "title": "Hosted App Verification Checks",
+   "desc": "Verify a hosted or installable app is really synced, installable and live on the user's devices before reporti",
+   "category": "汎用",
+   "date": "2026-11-19",
+   "learned": false
+  },
+  {
+   "id": "instagram_post_outcome_recovery",
+   "title": "Instagram Post Outcome Recovery",
+   "desc": "Resolve an Instagram post whose command lost its completion response, without double posting, when read back a",
+   "category": "運用",
+   "date": "2026-11-18",
+   "learned": true
+  },
+  {
+   "id": "scheduled_social_fallback",
+   "title": "Scheduled Social Post Fallback",
+   "desc": "Deliver a paste-ready manual post with a conditional follow-up when a scheduled social post cannot publish bec",
+   "category": "運用",
+   "date": "2026-11-03",
+   "learned": true
+  }
+ ]
+}

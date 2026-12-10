@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1026">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="右腕クエスト">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>右腕クエスト｜ボブの右腕の成長記録</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0b1026; --surface: #161d3d; --surface2: #1e2749; --line: #2c3763;
+    --gold: #f5c542; --gold2: #ffdf7e; --text: #f2f4ff; --muted: #9aa5cc;
+  }
+  body { background: radial-gradient(1200px 600px at 50% -10%, #1c2650 0%, var(--bg) 55%);
+    color: var(--text); font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    min-height: 100vh; padding: 20px 14px 48px; }
+  .wrap { max-width: 560px; margin: 0 auto; }
+  .hero { text-align: center; padding: 18px 10px 8px; position: relative; }
+  .mascot { width: 132px; height: 132px; margin: 0 auto; animation: float 3.2s ease-in-out infinite;
+    filter: drop-shadow(0 10px 22px rgba(0,0,0,.45)); }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+  .sparkle { position: absolute; color: var(--gold); animation: tw 1.8s ease-in-out infinite; font-size: 18px; }
+  @keyframes tw { 0%,100% { opacity: .15; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.2); } }
+  .name { font-size: 15px; color: var(--muted); letter-spacing: .18em; margin-top: 6px; }
+  .title { font-size: 30px; font-weight: 900; color: var(--gold); text-shadow: 0 2px 14px rgba(245,197,66,.35); }
+  .level { font-size: 17px; font-weight: 800; margin-top: 2px; }
+  .level b { font-size: 26px; color: #fff; }
+  .xpbar { height: 16px; background: #0a0e22; border: 1px solid var(--line); border-radius: 99px;
+    overflow: hidden; margin: 12px auto 6px; max-width: 420px; }
+  .xpfill { height: 100%; width: 0%; border-radius: 99px;
+    background: linear-gradient(90deg, #d99a16, var(--gold), var(--gold2));
+    transition: width 1.2s cubic-bezier(.2,.8,.2,1); }
+  .xptext { font-size: 12.5px; color: var(--muted); }
+  .xptext b { color: var(--gold2); }
+  .stats { display: flex; gap: 8px; justify-content: center; margin-top: 14px; flex-wrap: wrap; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 8px 14px; min-width: 96px; }
+  .stat .v { font-size: 20px; font-weight: 900; color: #fff; }
+  .stat .k { font-size: 11px; color: var(--muted); letter-spacing: .08em; }
+  h2 { font-size: 16px; margin: 26px 2px 10px; display: flex; align-items: center; gap: 8px; }
+  h2::before { content: ""; width: 4px; height: 18px; background: var(--gold); border-radius: 2px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 12px 14px; margin-bottom: 8px; }
+  .today-card { border-color: var(--gold); background: linear-gradient(180deg, #232a52, var(--surface)); }
+  .sk-title { font-weight: 800; font-size: 15px; }
+  .sk-desc { font-size: 12.5px; color: var(--muted); margin-top: 3px; line-height: 1.5; }
+  .meta { display: flex; gap: 6px; margin-top: 7px; flex-wrap: wrap; align-items: center; }
+  .tag { font-size: 10.5px; padding: 2px 8px; border-radius: 99px; background: var(--surface2);
+    border: 1px solid var(--line); color: var(--muted); }
+  .tag.cat { color: var(--gold2); border-color: #57501f; }
+  .tag.new { background: var(--gold); color: #231a00; font-weight: 800; border-color: var(--gold); }
+  .date { font-size: 11px; color: var(--muted); margin-left: auto; }
+  .achs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ach { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 11px 12px; }
+  .ach.on { border-color: var(--gold); background: linear-gradient(180deg, #262c50, var(--surface)); }
+  .ach .star { font-size: 17px; color: #59628c; }
+  .ach.on .star { color: var(--gold); }
+  .ach .an { font-weight: 800; font-size: 13.5px; margin-top: 2px; }
+  .ach .ad { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+  .ach.off { opacity: .55; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .chip { font-size: 12.5px; padding: 6px 13px; border-radius: 99px; background: var(--surface);
+    border: 1px solid var(--line); color: var(--muted); cursor: pointer; }
+  .chip.sel { background: var(--gold); color: #231a00; font-weight: 800; border-color: var(--gold); }
+  .log { font-size: 13px; }
+  .log .row { display: flex; gap: 10px; padding: 7px 2px; border-bottom: 1px dashed var(--line); }
+  .log .row:last-child { border-bottom: none; }
+  .log .d { color: var(--gold2); font-weight: 700; white-space: nowrap; font-size: 12px; padding-top: 1px; }
+  footer { text-align: center; color: var(--muted); font-size: 11px; margin-top: 30px; line-height: 1.7; }
+  .empty { color: var(--muted); font-size: 13px; padding: 6px 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span class="sparkle" style="left:12%; top:22px;">✦</span>
+    <span class="sparkle" style="right:13%; top:52px; animation-delay:.7s;">✦</span>
+    <span class="sparkle" style="right:22%; top:8px; animation-delay:1.2s; font-size:13px;">✦</span>
+    <svg class="mascot" viewBox="0 0 200 200" aria-label="右腕キャラ">
+      <ellipse cx="100" cy="182" rx="46" ry="7" fill="#000" opacity=".35"/>
+      <circle cx="100" cy="104" r="62" fill="#232c55"/>
+      <circle cx="100" cy="104" r="62" fill="none" stroke="#39406e" stroke-width="3"/>
+      <path d="M150 84 q34 6 30 34 q-3 20 -24 22 l-8 -16 q10 -4 9 -14 q-1 -11 -13 -13 z" fill="#232c55" stroke="#39406e" stroke-width="3"/>
+      <rect x="138" y="96" width="17" height="26" rx="6" transform="rotate(24 146 109)" fill="#f5c542" stroke="#c9930a" stroke-width="2"/>
+      <path d="M146 103 l2.2 4.6 5 .7 -3.6 3.5 .9 5 -4.5 -2.4 -4.5 2.4 .9 -5 -3.6 -3.5 5 -.7z" fill="#7a5b00"/>
+      <circle cx="80" cy="98" r="6.5" fill="#fff"/>
+      <circle cx="120" cy="98" r="6.5" fill="#fff"/>
+      <path d="M84 126 q16 12 32 0" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+      <circle cx="62" cy="116" r="7" fill="#f2a0b5" opacity=".65"/>
+      <circle cx="138" cy="116" r="7" fill="#f2a0b5" opacity=".65"/>
+      <path d="M58 62 q42 -26 84 0" stroke="#f5c542" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="name">ボ ブ の 右 腕</div>
+    <div class="title" id="title">…</div>
+    <div class="level">Lv. <b id="level">-</b></div>
+    <div class="xpbar"><div class="xpfill" id="xpfill"></div></div>
+    <div class="xptext" id="xptext">読み込み中…</div>
+    <div class="stats">
+      <div class="stat"><div class="v" id="stSkills">-</div><div class="k">総スキル</div></div>
+      <div class="stat"><div class="v" id="stXp">-</div><div class="k">総XP</div></div>
+      <div class="stat"><div class="v" id="stAch">-</div><div class="k">実績</div></div>
+    </div>
+  </div>
+
+  <h2>今日の習得</h2>
+  <div id="today"></div>
+
+  <h2>実績</h2>
+  <div class="achs" id="achs"></div>
+
+  <h2>スキル図鑑</h2>
+  <div class="chips" id="chips"></div>
+  <div id="skills"></div>
+
+  <h2>成長ログ</h2>
+  <div class="card log" id="log"></div>
+
+  <footer>ボブの右腕の成長記録 ／ データは毎晩自動で同期されます<br><span id="updated"></span></footer>
+</div>
+<script>
+const CATS = ["全部", "動画", "店舗", "漫画", "運用", "汎用"];
+let DATA = null, curCat = "全部";
+const esc = s => (s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const isNew = d => (new Date(DATA.today) - new Date(d)) / 864e5 <= 7;
+
+function skillCard(s) {
+  return `<div class="card">
+    <div class="sk-title">${esc(s.title)}</div>
+    ${s.desc ? `<div class="sk-desc">${esc(s.desc)}</div>` : ""}
+    <div class="meta">
+      <span class="tag cat">${esc(s.category)}系</span>
+      ${s.learned ? `<span class="tag">自律学習</span>` : ""}
+      ${isNew(s.date) ? `<span class="tag new">NEW</span>` : ""}
+      <span class="date">${esc(s.date)} 取得</span>
+    </div></div>`;
+}
+function renderSkills() {
+  const list = DATA.skills.filter(s => curCat === "全部" || s.category === curCat);
+  document.getElementById("skills").innerHTML =
+    list.length ? list.map(skillCard).join("") : `<div class="empty">まだありません</div>`;
+  document.getElementById("chips").innerHTML = CATS.map(c =>
+    `<button class="chip ${c === curCat ? "sel" : ""}" onclick="curCat='${c}';renderSkills()">${c}</button>`).join("");
+}
+fetch("data.json").then(r => r.json()).then(d => {
+  DATA = d;
+  document.getElementById("title").textContent = d.title;
+  document.getElementById("level").textContent = d.level;
+  document.getElementById("stSkills").textContent = d.totalSkills;
+  document.getElementById("stXp").textContent = d.xp.toLocaleString();
+  document.getElementById("stAch").textContent = d.achUnlocked + "/" + d.achTotal;
+  const pct = d.xpForNext ? Math.round(d.xpIntoLevel / d.xpForNext * 100) : 100;
+  document.getElementById("xptext").innerHTML = d.skillsToNext
+    ? `次のレベルまで あと <b>${d.skillsToNext}スキル</b>（${d.xpIntoLevel} / ${d.xpForNext} XP）`
+    : `最大レベル到達！`;
+  requestAnimationFrame(() => document.getElementById("xpfill").style.width = pct + "%");
+  document.getElementById("today").innerHTML = d.todaySkills.length
+    ? d.todaySkills.map(s => `<div class="card today-card">${skillCard(s).replace(/^<div class="card">|<\/div>$/g, "")}</div>`).join("")
+    : `<div class="empty">今日はまだ新規スキルなし。明日に期待！</div>`;
+  document.getElementById("achs").innerHTML = d.achievements.map(a =>
+    `<div class="ach ${a.unlocked ? "on" : "off"}">
+       <div class="star">${a.unlocked ? "★" : "☆"}</div>
+       <div class="an">${esc(a.name)}</div>
+       <div class="ad">${esc(a.desc)}${a.unlocked && a.date ? " ／ " + a.date : ""}</div>
+     </div>`).join("");
+  const log = {};
+  d.skills.forEach(s => { (log[s.date] = log[s.date] || []).push(s.title); });
+  document.getElementById("log").innerHTML = Object.keys(log).sort().reverse().slice(0, 10)
+    .map(dt => `<div class="row"><span class="d">${dt}</span><span>${log[dt].map(esc).join("、")}</span></div>`).join("");
+  document.getElementById("updated").textContent = "最終更新: " + d.updatedAt.replace("T", " ").slice(0, 16);
+  renderSkills();
+}).catch(() => {
+  document.getElementById("xptext").textContent = "データ読み込みに失敗しました";
+});
+</script>
+</body>
+</html>
