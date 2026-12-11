@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T11:48:24+09:00",
+ "updatedAt": "2026-12-11T15:51:47+09:00",
  "totalSkills": 38,
  "xp": 3800,
  "level": 9,
@@ -7,87 +7,15 @@
  "xpIntoLevel": 200,
  "xpForNext": 900,
  "skillsToNext": 7,
- "today": "2026-12-10",
+ "today": "2026-12-11",
  "todaySkills": [
   {
-   "id": "ffmpeg-pro",
-   "title": "ffmpeg-pro",
-   "desc": "Master FFmpeg for video/audio conversion, compression, trimming, subtitles, streaming, and batch processing.",
-   "category": "動画",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "short-form-video",
-   "title": "Short-Form Video Pipeline (TikTok / Reels / Shorts)",
-   "desc": "Short-form video production spec (TikTok/Reels/Shorts): safe zones per platform, upload specs, duration strate",
-   "category": "動画",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "social-media-manager",
-   "title": "social-media-manager",
-   "desc": "Plan, create, and manage social media presence — content calendars, platform strategy, engagement, and perform",
-   "category": "運用",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "subtitle-pro",
-   "title": "subtitle-pro",
-   "desc": "Create accurate subtitles and captions with timing, formatting standards, SRT/VTT workflows, and QC.",
-   "category": "動画",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "thumbnail-maker",
-   "title": "thumbnail-maker",
-   "desc": "Design high-CTR video thumbnails with composition, text, emotion, and platform-specific optimization.",
-   "category": "動画",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "video-color-grading",
-   "title": "Color Grading for Video Production",
-   "desc": "Color grading craft for video: profiles, LUT workflow, FFmpeg filter reference (eq, curves, lut3d), skin-tone ",
-   "category": "動画",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "video-marketer",
-   "title": "video-marketer",
-   "desc": "Do video marketing — YouTube strategy, short-form video, video ads, and repurposing video into pipeline.",
-   "category": "動画",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "video-subtitle-sync",
-   "title": "Subtitle Sync Skill",
-   "desc": "Subtitle timing strategy for video: SRT/VTT formats, cue-length rules for vertical short-form, readability.",
-   "category": "動画",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "video-typography",
-   "title": "Typography for Video Production",
-   "desc": "Typography for video: title/body/subtitle sizing, reading speed, safe areas, contrast, font discipline.",
-   "category": "動画",
-   "date": "2026-12-10",
-   "learned": false
-  },
-  {
-   "id": "weekly-ops-report",
-   "title": "Weekly Ops Report",
-   "desc": "Turn raw operational data into a weekly management report that answers exactly three questions - what changed,",
-   "category": "運用",
-   "date": "2026-12-10",
-   "learned": false
+   "id": "advertising_campaigns_live_check",
+   "title": "Advertising Campaign Live Check",
+   "desc": "Check whether an existing ad campaign is still live, confirm a manual fix was saved, and choose the optimisati",
+   "category": "店舗",
+   "date": "2026-12-11",
+   "learned": true
   }
  ],
  "achievements": [
@@ -186,6 +114,14 @@
   "店舗": 5
  },
  "skills": [
+  {
+   "id": "advertising_campaigns_live_check",
+   "title": "Advertising Campaign Live Check",
+   "desc": "Check whether an existing ad campaign is still live, confirm a manual fix was saved, and choose the optimisati",
+   "category": "店舗",
+   "date": "2026-12-11",
+   "learned": true
+  },
   {
    "id": "weekly-ops-report",
    "title": "Weekly Ops Report",
@@ -328,14 +264,6 @@
    "desc": "",
    "category": "漫画",
    "date": "2026-12-07",
-   "learned": false
-  },
-  {
-   "id": "advertising_campaigns_live_check",
-   "title": "Advertising Campaign Live Check",
-   "desc": "Check whether an existing ad campaign is still live, confirm a manual fix was saved, and choose the optimisati",
-   "category": "店舗",
-   "date": "2026-12-06",
    "learned": false
   },
   {
