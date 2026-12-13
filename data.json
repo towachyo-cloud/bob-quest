@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T21:02:51+09:00",
+ "updatedAt": "2026-12-13T21:02:53+09:00",
  "totalSkills": 38,
  "xp": 3800,
  "level": 9,
@@ -7,14 +7,14 @@
  "xpIntoLevel": 200,
  "xpForNext": 900,
  "skillsToNext": 7,
- "today": "2026-12-12",
+ "today": "2026-12-13",
  "todaySkills": [
   {
-   "id": "vertical_short_text_overlay_check",
-   "title": "Vertical Short Text Overlay Check",
-   "desc": "Verify headline and caption overlays in a vertical short by measuring rendered frames against the format safe ",
-   "category": "動画",
-   "date": "2026-12-12",
+   "id": "advertising_campaigns_live_check",
+   "title": "Advertising Campaign Live Check",
+   "desc": "Check whether an existing ad campaign is still live, confirm a manual fix was saved, choose the optimisation o",
+   "category": "店舗",
+   "date": "2026-12-13",
    "learned": true
   }
  ],
@@ -115,19 +115,19 @@
  },
  "skills": [
   {
+   "id": "advertising_campaigns_live_check",
+   "title": "Advertising Campaign Live Check",
+   "desc": "Check whether an existing ad campaign is still live, confirm a manual fix was saved, choose the optimisation o",
+   "category": "店舗",
+   "date": "2026-12-13",
+   "learned": true
+  },
+  {
    "id": "vertical_short_text_overlay_check",
    "title": "Vertical Short Text Overlay Check",
    "desc": "Verify headline and caption overlays in a vertical short by measuring rendered frames against the format safe ",
    "category": "動画",
    "date": "2026-12-12",
-   "learned": true
-  },
-  {
-   "id": "advertising_campaigns_live_check",
-   "title": "Advertising Campaign Live Check",
-   "desc": "Check whether an existing ad campaign is still live, confirm a manual fix was saved, and choose the optimisati",
-   "category": "店舗",
-   "date": "2026-12-11",
    "learned": true
   },
   {
