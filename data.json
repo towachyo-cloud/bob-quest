@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T21:02:53+09:00",
+ "updatedAt": "2026-12-14T21:02:59+09:00",
  "totalSkills": 38,
  "xp": 3800,
  "level": 9,
@@ -7,14 +7,14 @@
  "xpIntoLevel": 200,
  "xpForNext": 900,
  "skillsToNext": 7,
- "today": "2026-12-13",
+ "today": "2026-12-14",
  "todaySkills": [
   {
-   "id": "advertising_campaigns_live_check",
-   "title": "Advertising Campaign Live Check",
-   "desc": "Check whether an existing ad campaign is still live, confirm a manual fix was saved, choose the optimisation o",
-   "category": "店舗",
-   "date": "2026-12-13",
+   "id": "instagram_post_outcome_recovery",
+   "title": "Instagram Post Outcome Recovery",
+   "desc": "Resolve unknown Instagram post outcomes and complete scheduled account reports from local records when Instagr",
+   "category": "運用",
+   "date": "2026-12-14",
    "learned": true
   }
  ],
@@ -114,6 +114,14 @@
   "店舗": 5
  },
  "skills": [
+  {
+   "id": "instagram_post_outcome_recovery",
+   "title": "Instagram Post Outcome Recovery",
+   "desc": "Resolve unknown Instagram post outcomes and complete scheduled account reports from local records when Instagr",
+   "category": "運用",
+   "date": "2026-12-14",
+   "learned": true
+  },
   {
    "id": "advertising_campaigns_live_check",
    "title": "Advertising Campaign Live Check",
@@ -401,14 +409,6 @@
    "category": "汎用",
    "date": "2026-11-19",
    "learned": false
-  },
-  {
-   "id": "instagram_post_outcome_recovery",
-   "title": "Instagram Post Outcome Recovery",
-   "desc": "Resolve an Instagram post whose command lost its completion response, without double posting, when read back a",
-   "category": "運用",
-   "date": "2026-11-18",
-   "learned": true
   },
   {
    "id": "scheduled_social_fallback",
