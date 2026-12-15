@@ -1,21 +1,21 @@
 {
- "updatedAt": "2026-12-14T21:02:59+09:00",
- "totalSkills": 38,
- "xp": 3800,
+ "updatedAt": "2026-12-15T21:02:54+09:00",
+ "totalSkills": 39,
+ "xp": 3900,
  "level": 9,
  "title": "英傑右腕",
- "xpIntoLevel": 200,
+ "xpIntoLevel": 300,
  "xpForNext": 900,
- "skillsToNext": 7,
- "today": "2026-12-14",
+ "skillsToNext": 6,
+ "today": "2026-12-15",
  "todaySkills": [
   {
-   "id": "instagram_post_outcome_recovery",
-   "title": "Instagram Post Outcome Recovery",
-   "desc": "Resolve unknown Instagram post outcomes and complete scheduled account reports from local records when Instagr",
-   "category": "運用",
-   "date": "2026-12-14",
-   "learned": true
+   "id": "meta_ads_low_budget",
+   "title": "Meta Ads — Low-Budget Playbook（低予算Meta広告）",
+   "desc": "Low-budget Meta (Facebook/Instagram) ad operations rules — simple campaign structure, broad targeting, creativ",
+   "category": "汎用",
+   "date": "2026-12-15",
+   "learned": false
   }
  ],
  "achievements": [
@@ -108,12 +108,20 @@
  "achTotal": 12,
  "byCategory": {
   "運用": 5,
-  "汎用": 7,
+  "汎用": 8,
   "漫画": 6,
   "動画": 15,
   "店舗": 5
  },
  "skills": [
+  {
+   "id": "meta_ads_low_budget",
+   "title": "Meta Ads — Low-Budget Playbook（低予算Meta広告）",
+   "desc": "Low-budget Meta (Facebook/Instagram) ad operations rules — simple campaign structure, broad targeting, creativ",
+   "category": "汎用",
+   "date": "2026-12-15",
+   "learned": false
+  },
   {
    "id": "instagram_post_outcome_recovery",
    "title": "Instagram Post Outcome Recovery",
