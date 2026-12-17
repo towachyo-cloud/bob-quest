@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T21:03:09+09:00",
+ "updatedAt": "2026-12-17T21:03:07+09:00",
  "totalSkills": 39,
  "xp": 3900,
  "level": 9,
@@ -7,7 +7,7 @@
  "xpIntoLevel": 300,
  "xpForNext": 900,
  "skillsToNext": 6,
- "today": "2026-12-16",
+ "today": "2026-12-17",
  "todaySkills": [],
  "achievements": [
   {
@@ -263,7 +263,7 @@
    "desc": "Extract and measure a user supplied reference, such as a video, a shop collection or a candidate list, before ",
    "category": "漫画",
    "date": "2026-12-07",
-   "learned": true
+   "learned": false
   },
   {
    "id": "muse-video",
