@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:03:13+09:00",
+ "updatedAt": "2026-12-20T21:02:54+09:00",
  "totalSkills": 39,
  "xp": 3900,
  "level": 9,
@@ -7,7 +7,7 @@
  "xpIntoLevel": 300,
  "xpForNext": 900,
  "skillsToNext": 6,
- "today": "2026-12-19",
+ "today": "2026-12-20",
  "todaySkills": [],
  "achievements": [
   {
@@ -84,7 +84,7 @@
    "id": "week",
    "name": "学習週間",
    "desc": "7日間で3日以上スキル取得",
-   "unlocked": true,
+   "unlocked": false,
    "date": ""
   },
   {
@@ -95,7 +95,7 @@
    "date": ""
   }
  ],
- "achUnlocked": 11,
+ "achUnlocked": 10,
  "achTotal": 12,
  "byCategory": {
   "運用": 5,
@@ -364,7 +364,7 @@
   {
    "id": "store_operations_shopify_checks",
    "title": "Shopify Storefront Checks",
-   "desc": "Verify Shopify price, buyability, delivery and product image changes at the live storefront when connector amo",
+   "desc": "Confirm the form of a Shopify storefront change before publishing and sweep the product page, cart, checkout a",
    "category": "店舗",
    "date": "2026-11-27",
    "learned": true
