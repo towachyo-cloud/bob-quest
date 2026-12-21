@@ -1,14 +1,23 @@
 {
- "updatedAt": "2026-12-20T21:02:54+09:00",
- "totalSkills": 39,
- "xp": 3900,
+ "updatedAt": "2026-12-21T21:03:42+09:00",
+ "totalSkills": 40,
+ "xp": 4000,
  "level": 9,
  "title": "英傑右腕",
- "xpIntoLevel": 300,
+ "xpIntoLevel": 400,
  "xpForNext": 900,
- "skillsToNext": 6,
- "today": "2026-12-20",
- "todaySkills": [],
+ "skillsToNext": 5,
+ "today": "2026-12-21",
+ "todaySkills": [
+  {
+   "id": "jordan_welch_playbook",
+   "title": "Jordan Welch Playbook（ドロップシッピング／EC実務）",
+   "desc": "Jordan Welch 系ドロップシッピング/EC実務プレイブック — 勝ち商品5基準、無料バーナー法、AI検証、損益分岐CPA/ROASと広告キル基準、ファネル診断、商品ページの型、1変数テスト、リターゲティング/ピ",
+   "category": "汎用",
+   "date": "2026-12-21",
+   "learned": false
+  }
+ ],
  "achievements": [
   {
    "id": "first",
@@ -42,7 +51,7 @@
    "id": "forty",
    "name": "伝説への挑戦",
    "desc": "スキル40個到達",
-   "unlocked": false,
+   "unlocked": true,
    "date": ""
   },
   {
@@ -95,16 +104,24 @@
    "date": ""
   }
  ],
- "achUnlocked": 10,
+ "achUnlocked": 11,
  "achTotal": 12,
  "byCategory": {
   "運用": 5,
-  "汎用": 8,
+  "汎用": 9,
   "漫画": 6,
   "動画": 15,
   "店舗": 5
  },
  "skills": [
+  {
+   "id": "jordan_welch_playbook",
+   "title": "Jordan Welch Playbook（ドロップシッピング／EC実務）",
+   "desc": "Jordan Welch 系ドロップシッピング/EC実務プレイブック — 勝ち商品5基準、無料バーナー法、AI検証、損益分岐CPA/ROASと広告キル基準、ファネル診断、商品ページの型、1変数テスト、リターゲティング/ピ",
+   "category": "汎用",
+   "date": "2026-12-21",
+   "learned": false
+  },
   {
    "id": "meta_ads_low_budget",
    "title": "Meta Ads — Low-Budget Playbook（低予算Meta広告）",
@@ -263,7 +280,7 @@
    "desc": "Extract and measure a user supplied reference, such as a video, a shop collection or a candidate list, before ",
    "category": "漫画",
    "date": "2026-12-07",
-   "learned": false
+   "learned": true
   },
   {
    "id": "muse-video",
