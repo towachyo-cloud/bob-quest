@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T21:03:42+09:00",
+ "updatedAt": "2026-12-22T21:03:08+09:00",
  "totalSkills": 40,
  "xp": 4000,
  "level": 9,
@@ -7,17 +7,8 @@
  "xpIntoLevel": 400,
  "xpForNext": 900,
  "skillsToNext": 5,
- "today": "2026-12-21",
- "todaySkills": [
-  {
-   "id": "jordan_welch_playbook",
-   "title": "Jordan Welch Playbook（ドロップシッピング／EC実務）",
-   "desc": "Jordan Welch 系ドロップシッピング/EC実務プレイブック — 勝ち商品5基準、無料バーナー法、AI検証、損益分岐CPA/ROASと広告キル基準、ファネル診断、商品ページの型、1変数テスト、リターゲティング/ピ",
-   "category": "汎用",
-   "date": "2026-12-21",
-   "learned": false
-  }
- ],
+ "today": "2026-12-22",
+ "todaySkills": [],
  "achievements": [
   {
    "id": "first",
@@ -381,7 +372,7 @@
   {
    "id": "store_operations_shopify_checks",
    "title": "Shopify Storefront Checks",
-   "desc": "Confirm the form of a Shopify storefront change before publishing and sweep the product page, cart, checkout a",
+   "desc": "Confirm the form of a Shopify storefront change before publishing, click through every selectable combination ",
    "category": "店舗",
    "date": "2026-11-27",
    "learned": true
