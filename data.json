@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T21:04:09+09:00",
+ "updatedAt": "2026-12-26T21:03:00+09:00",
  "totalSkills": 40,
  "xp": 4000,
  "level": 9,
@@ -7,7 +7,7 @@
  "xpIntoLevel": 400,
  "xpForNext": 900,
  "skillsToNext": 5,
- "today": "2026-12-25",
+ "today": "2026-12-26",
  "todaySkills": [],
  "achievements": [
   {
@@ -364,7 +364,7 @@
   {
    "id": "manga_production_pipeline",
    "title": "Manga Production Pipeline",
-   "desc": "Run manga work end to end from batch queue and screening through identification, remake or image short build, ",
+   "desc": "Run manga work end to end from per account format verification, batch queue and screening through identificati",
    "category": "漫画",
    "date": "2026-12-01",
    "learned": true
